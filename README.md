@@ -1,6 +1,6 @@
 # Heatmaps for the Maximal Covering Location Problem
 
-Code accompanying the paper **[Heatmaps for Maximum Coverage Facility Location Optimization ]** by [Van Veggel, B. W. J. R., Den Hertog, D., Gromicho, J. A. S.] ([Submitted to Manufacturing & Service Operations Management, 2026]).
+Code accompanying the paper **Heatmaps for Maximum Coverage Facility Location Optimization** by Van Veggel, B. W. J. R., Den Hertog, D., Gromicho, J. A. S. Submitted to Manufacturing & Service Operations Management, 2026.
 
 The paper introduces heatmaps: a way to reduce the set of candidate locations for large-scale Maximal Covering Location Problems (MCLP) while preserving solution quality. The methods are applied to water point placement in West Darfur.
 
