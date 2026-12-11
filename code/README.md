@@ -1,6 +1,6 @@
 # Code
 
-Python code for the heatmap paper: generating reduced candidate location sets ("heatmaps") for the Maximal Covering Location Problem (MCLP) and solving the MCLP on them. The case study is water point placement in West Darfur.
+Python code for the heatmap paper: generating reduced candidate location sets ("heatmaps") for the Maximal Covering Location Problem (MCLP) and solving the MCLP on them. 
 
 ## Files
 
