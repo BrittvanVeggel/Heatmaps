@@ -2,17 +2,9 @@
 
 Python code for the heatmap paper: generating reduced candidate location sets ("heatmaps") for the Maximal Covering Location Problem (MCLP) and solving the MCLP on them. The case study is water point placement in West Darfur.
 
-## Workflow
-
-1. **Generate an input set** of candidate locations, either a regular grid (baseline) or one of the heatmap variants.
-2. **Remove dominated candidates.** A candidate is dominated if another candidate covers at least the same population points.
-3. **Solve the MCLP per cluster** with Gurobi, for an increasing number of facilities, which gives a coverage curve per cluster.
-4. **Combine the clusters** with dynamic programming into one coverage curve for the whole region.
-5. **Improve the solutions** by moving each chosen location to a better nearby location.
+## Files
 
 Each script reads its settings from a `settings_*.py` file. Change the settings there rather than in the scripts.
-
-## Files
 
 ### Data loading
 | File | Description |
