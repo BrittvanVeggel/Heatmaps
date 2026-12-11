@@ -1,0 +1,41 @@
+MAX_CLUSTER_SIZE = 99999999999999# 5000
+MAX_CLUST_SIZE = MAX_CLUSTER_SIZE
+MAX_SIZE_EDGES = 20000
+ONLY_NON_DOMINANTED = True
+
+CLUSTERS = 'All'
+CHOICE = 'maxcover'
+OBJECTIVE = "max_cover"
+MAX_NUMBER_WELLS=range(1,5000)
+MIN_COVER=[100]
+MIP_GAP=0.001
+
+NODES_NOT_POP = False
+
+SAVE_COVERAGE_CURVES = True
+SAVE_AMOUNT_VARIABLES = True
+SAVE_RUNTIMES = True
+SAVE_HEATMAP_INFO = True
+SAVE_POPULATION_WITH_CLUSTERS = True
+
+DYNAMIC_PROGRAMMING = True
+SAVE_MEMO = True
+PLOT_FINAL_PARETO = False
+
+ONLY_APPLY_DYNAMIC_PROGRAMMING = False #set to false if wanting to run coverage curve calculation
+
+PLOT_PARETO=False
+PLOT_INFO=True
+PATH_FOR_RESULTS='../results/'
+PATH_FOR_DATA='../data/'
+crs_ = 32634
+buf_opt = 500
+DRIVEWAY_DIST = int(0.25*buf_opt)
+DRIVEWAY_DISTANCE = DRIVEWAY_DIST
+
+PATH_FOR_INPUTSET = PATH_FOR_DATA+'input_sets/road_hm/maxdist_'+str(buf_opt)+'/hm_dd_'+str(int(DRIVEWAY_DIST))+'/'
+
+
+CASENAME = 'hm_input_roads_'+str(buf_opt)+'_'+str(DRIVEWAY_DIST)
+
+NR_WORKERS = 5
