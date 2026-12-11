@@ -1,0 +1,43 @@
+INPUT_NAME = 'heatmaps' # 'heatmaps' 'kmeans' 'heatmap_grids' 'grid'
+ONLY_NON_DOMINANTED = True
+PLOT_INFO  =True
+
+if ONLY_NON_DOMINANTED: CASENAME_DOM = 'only_nondom'
+else: CASENAME_DOM = 'with_dom'
+
+GRIDSTEP = 250
+ONLY_SURROUNDINGS = True
+RADIUS_LIMIT = 4*GRIDSTEP
+
+CHOICE = 'maxcover'
+OBJECTIVE = "max_cover"
+MAX_NUMBER_WELLS = range(1,50000)
+MIN_COVER=[100]
+MIP_GAP=0.001
+
+SAVE_COVERAGE_CURVES = True
+SAVE_AMOUNT_VARIABLES = True
+SAVE_RUNTIMES = True
+
+DYNAMIC_PROGRAMMING = True
+SAVE_MEMO = True
+PLOT_FINAL_PARETO = False
+
+ONLY_APPLY_DYNAMIC_PROGRAMMING = False
+
+PLOT_PARETO=False
+PATH_FOR_RESULTS='../results/'
+PATH_FOR_DATA='../data/'
+PATH_FOR_INPUTSET=PATH_FOR_DATA+'input_sets/heatmaps/dist_500/heatmap_dist_500_cluster'
+
+# CASENAME='input_'+INPUT_NAME+'_'+CASENAME_DOM+'_subclusters'
+CASENAME='final_10subcl_'+INPUT_NAME+CASENAME_DOM
+
+crs_ = 32634
+buf_opt = 500
+
+NR_WORKERS = 5
+
+DROP_DUPL_BEFORE = False
+
+
