@@ -30,9 +30,23 @@ The optimisation models require **Gurobi** with a valid license (free for academ
 5. Optionally improve the solutions (`code/improve_coord_solutions_2.py`).
 6. Analyse the results and create the figures with the notebooks in `experiments/`.
 
+## Acknowledgements
+
+The MCLP optimisation model in `code/optimization_models.py` is adapted from the
+[WaterWellAccess](https://github.com/valentijnstienen/WaterwellAccess) repository by Valentijn Stienen. We thank him for making
+his code available.
 ## Data
 
-The data is not included in this repository. [Describe the data sources here, e.g. population data and water point locations for West Darfur, and where to obtain them.]
+The data is not included in this repository, but all sources are publicly available.
+
+| Data | Source |
+|---|---|
+| Population (demand points) | WorldPop: Bondarenko, M., Kerr, D., Sorichetta, A. and Tatem, A.J. (2020). *Census/projection-disaggregated gridded population datasets, adjusted to match the corresponding UNPD 2020 estimates, for 51 countries across sub-Saharan Africa using building footprints.* University of Southampton. [doi:10.5258/SOTON/WP00683](https://doi.org/10.5258/SOTON/WP00683) |
+| Road network (road-based heatmaps) | [OpenStreetMap](https://www.openstreetmap.org) contributors, retrieved with [OSMnx](https://github.com/gboeing/osmnx) (Boeing, 2025) |
+| Administrative boundaries (figures) | [GADM](https://gadm.org) version 4.1, Sudan |
+| [Existing water points] | [source] |
+
+The case study covers West Darfur, Sudan. Place the data in a `data/` folder next to `code/` and `experiments/`, or change `PATH_FOR_DATA` in the settings files.
 
 ## Citation
 
